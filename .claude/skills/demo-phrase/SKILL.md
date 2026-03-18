@@ -5,20 +5,24 @@ description: "Orchestrates the full demo UI lifecycle: creates/updates the demo 
 
 ## Overview
 
-This skill orchestrates an iterative build-and-review loop for the demo UI. It delegates creation to the **frontend-demo-technician** agent and review to the **development-reviewer** agent, repeating until the demo reaches ≥90% feature completion.
+This skill orchestrates an iterative build-and-review loop for the demo UI. It first ensures `WBS_Analysis.md` exists (delegating to the **business-analyst** agent if needed), then delegates creation to the **frontend-demo-technician** agent and review to the **development-reviewer** agent, repeating until the demo reaches ≥90% feature completion.
 
 ## Workflow
 
+### Step 0 — Ensure WBS_Analysis Exists
+
+Check if `WBS_Analysis.md` exists in the project. If it does **not** exist, launch the **business-analyst** agent to create it (using the `wbs-analysis` skill). Do not proceed until `WBS_Analysis.md` is available.
+
 ### Step 1 — Create or Update the Demo UI
 
-Launch the **frontend-demo-technician** agent and instruct it to execute the `create-demo-ui` skill.
+Launch the **frontend-demo-technician** sub-agent and instruct it to execute the `create-demo-ui` skill.
 
 - On the **first iteration**, the agent creates the demo from scratch based on `WBS_Analysis.md` and `WBS.md`.
 - On **subsequent iterations**, pass the reviewer's missing/partial feature list to the agent so it focuses on fixing and completing those specific items.
 
 ### Step 2 — Review the Demo UI
 
-After the demo UI is created or updated, launch the **development-reviewer** agent and instruct it to execute the `review-demo-ui` skill.
+After the demo UI is created or updated, launch the **development-reviewer** sub-agent and instruct it to execute the `review-demo-ui` skill.
 
 - The reviewer will verify the build, audit all screens/features against `WBS_Analysis.md` and `WBS.md`, and produce a structured report with an **Overall Completion %**.
 
@@ -26,12 +30,12 @@ After the demo UI is created or updated, launch the **development-reviewer** age
 
 Check the **Overall Completion %** from the reviewer's report:
 
-- If **< 90%**: Go back to **Step 1**. Pass the list of ❌ Missing and ⚠️ Partial features from the review report to the frontend-demo-technician agent so it knows exactly what to fix.
-- If **≥ 90%**: Proceed to **Step 4**.
+- If **< 90%**: Go back to **Step 1**. Pass the list of missing and partial features from the review report to the frontend-demo-technician sub-agent so it knows exactly what to fix.
+- If **>= 90%**: Proceed to **Step 4**.
 
 ### Step 4 — Final Report
 
-Ask the **development-reviewer** agent to produce a **final report** that includes:
+Ask the **development-reviewer** sub-agent to produce a **final report** that includes:
 
 1. The full feature coverage table (from the last review)
 2. The completion summary with percentages
