@@ -1,0 +1,165 @@
+# ========================
+# Dependencies
+# ========================
+node_modules/
+.pnp
+.pnp.js
+
+# ========================
+# Build & Output
+# ========================
+dist/
+build/
+out/
+.next/
+.nuxt/
+*.tsbuildinfo
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# Testing & Coverage
+# ========================
+coverage/
+.nyc_output/
+*.lcov
+
+# ========================
+# Vite
+# ========================
+*.local
+
+# ========================
+# Prisma
+# ========================
+prisma/*.db
+prisma/*.db-journal
+
+# ========================
+# Docker
+# ========================
+docker-compose.override.yml
+
+# ========================
+# React Native / Expo
+# ========================
+.expo/
+ios/
+android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================
+# Editors & IDEs
+# ========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# ========================
+# .NET
+# ========================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dll
+*.exe
+*.pdb
+*.mdf
+*.ldf
+*.nupkg
+project.lock.json
+.vs/
+packages/
+*.userprefs
+*.[Cc]ache
+[Tt]est[Rr]esult*/
+BundleArtifacts/
+PublishProfiles/
+launchSettings.json
+
+# ========================
+# Java
+# ========================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+target/
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+.settings/
+.classpath
+.project
+.factorypath
+*.iml
+
+# ========================
+# Ruby
+# ========================
+*.gem
+*.rbc
+/.config
+/vendor/bundle
+/lib/bundler/man/
+.bundle/
+.byebug_history
+.ruby-version
+.ruby-gemset
+.rvmrc
+/tmp/
+/spec/reports/
+/test/tmp/
+/test/version_tmp/
+
+# ========================
+# Misc
+# ========================
+*.tgz
+.cache/
+.temp/
+.tmp/
