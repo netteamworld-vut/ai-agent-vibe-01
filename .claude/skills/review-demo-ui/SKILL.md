@@ -1,6 +1,6 @@
 ---
 name: review-demo-ui
-description: "Review the frontend demo codebase against WBS_Analysis.md and WBS.md requirements. Reports completion percentage and lists all missing features."
+description: "Review the frontend demo codebase against WBS_Analysis.md and wbs.csv requirements. Reports completion percentage and lists all missing features."
 ---
 
 ## Step 1 — Identify the source code folder
@@ -22,7 +22,7 @@ npm install && npm run build
 
 ## Step 3 — Read the requirements
 
-Read both `WBS_Analysis.md` and `WBS.md` in full to extract:
+Read both `WBS_Analysis.md` and `wbs.csv` in full to extract:
 
 - Every **screen / page** defined
 - Every **feature** and **user flow** described

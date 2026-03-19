@@ -1,13 +1,13 @@
 ---
 name: create-demo-ui
-description: "Skill for creating demo UIs from WBS_Analysis.md and WBS.md using React.js, Vite, and Material UI v7."
+description: "Skill for creating demo UIs from WBS_Analysis.md and wbs.csv using React.js, Vite, and Material UI v7."
 ---
 
-Use `WBS_Analysis.md` and `WBS.md` to understand all features, screens, and user flows, and implement the UI using React.js, Vite, and Material UI v7.
+Use `WBS_Analysis.md` and `wbs.csv` to understand all features, screens, and user flows, and implement the UI using React.js, Vite, and Material UI v7.
 
 ## Requirements
 
-- Read `WBS_Analysis.md` and `WBS.md` to understand all features, screens, and user flows before writing any code.
+- Read `WBS_Analysis.md` and `wbs.csv` to understand all features, screens, and user flows before writing any code.
 - Use **mock data** for all data — no real API calls or backend integration.
 - Focus entirely on **UI and UX quality**: layout, spacing, typography, component hierarchy, and interaction feel.
 - The UI must be **fully responsive** across desktop, tablet, and mobile breakpoints using MUI's responsive system (`sx`, `useMediaQuery`, `Grid`, `Stack`).
@@ -33,6 +33,6 @@ Use `WBS_Analysis.md` and `WBS.md` to understand all features, screens, and user
 ## Deliverables
 
 1. A working Vite + React project scaffolded and runnable with `npm install && npm run dev`.
-2. All screens and flows described in `WBS_Analysis.md` and `WBS.md` implemented with mock data.
+2. All screens and flows described in `WBS_Analysis.md` and `wbs.csv` implemented with mock data.
 3. Responsive layout verified at three breakpoints: mobile (≤600px), tablet (601–1024px), desktop (>1024px).
 4. No placeholder "coming soon" screens — every section must have representative mock content.

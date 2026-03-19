@@ -1,13 +1,17 @@
 ---
 name: wbs-analysis
-description: Analyze `WBS.md` and create a comprehensive document named `WBS_Analysis.md` as a Senior Business Analyst.
+description: Analyze `wbs.csv` and create a comprehensive document named `WBS_Analysis.md` as a Senior Business Analyst.
 ---
+
+## Agents
+
+Recommended agents to use for this skill: business-analyst
 
 ## Step 1 — Identify the WBS file
 
-Ask the user: **"What is the WBS file to analyze?"** (default: `WBS.md`)
+Ask the user: **"What is the WBS file to analyze?"** (default: `wbs.csv`)
 
-Wait for the user's answer before proceeding. Use the provided path, or `WBS.md` if the user confirms the default.
+Wait for the user's answer before proceeding. Use the provided path, or `wbs.csv` if the user confirms the default.
 
 ## Step 2 — Analyze the WBS file
 

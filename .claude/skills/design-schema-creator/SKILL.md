@@ -9,7 +9,7 @@ Ask the user: **"Please confirm the paths for the following source files (press 
 
 | Document | Default path |
 |---|---|
-| WBS | `WBS.md` |
+| WBS | `wbs.csv` |
 | WBS Analysis | `WBS_Analysis.md` |
 | Backend Implementation Guide | `backend_implementation_guide.md` |
 | Frontend Implementation Guide | `frontend_implementation_guide.md` |
