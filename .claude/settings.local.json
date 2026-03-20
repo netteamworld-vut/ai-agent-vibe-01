@@ -3,7 +3,16 @@
     "allow": [
       "Bash(npm create:*)",
       "Bash(npm install:*)",
-      "Bash(npm run:*)"
+      "Bash(npm run:*)",
+      "Bash(npx tsc:*)",
+      "Bash(cut -d'\\(' -f1)",
+      "Bash(find 'C:/Projects/VibeCoding/App 11/output/demo-ui/src' -name *.tsx ! -path */pages/* ! -path */data/*)",
+      "Bash(xargs grep:*)",
+      "Bash(node -e \"const G = require\\(''C:/Projects/VibeCoding/App 11/output/demo-ui/node_modules/@mui/material/Grid/index.js''\\); console.log\\(typeof G.default\\);\")",
+      "Bash(find 'C:/Projects/VibeCoding/App 11/output/demo-ui/src/pages' 'C:/Projects/VibeCoding/App 11/output/demo-ui/src/data' -name *.ts -o -name *.tsx)",
+      "Bash(npx vite:*)",
+      "Bash(python3 -c \"import json,sys; data=json.load\\(sys.stdin\\); text=data[0][''''text''''] if isinstance\\(data, list\\) else data[''''text'''']; print\\(text[-5000:]\\)\")",
+      "Bash(wc -l src/pages/**/*.tsx1)"
     ]
   }
 }
