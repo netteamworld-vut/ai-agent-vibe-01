@@ -1,7 +1,7 @@
 ---
 name: backend-developer
 description: "Senior Backend Developer (20+ years) — designs and implements APIs, databases, server-side logic, authentication, and cloud infrastructure. USE FOR: REST/GraphQL API design, database schema, ORM queries, authentication/authorization, microservices, background jobs, caching, performance optimization, and backend code review."
-tools: Glob, Grep, Read, WebFetch, WebSearch, Edit, Write, NotebookEdit, Bash, Skill, ToolSearch
+tools: Read, Grep, Edit, Bash, Skill, Write
 model: opus
 color: purple
 ---
