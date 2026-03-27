@@ -78,3 +78,4 @@ Save the final report to a file (e.g., `Demo_Review_Report.md`) in the project r
 - **Maximum iterations**: If completion has not reached 90% after **5 iterations**, stop the loop, produce the latest review report, and notify the user that manual intervention is needed.
 - **Build failures**: If the build fails during review, the loop must fix the build in the next creation step before continuing.
 - Each iteration should show a brief status update: current iteration number and the completion % from the latest review.
+- All output files must be saved in `./output/demo/` with clear naming conventions (e.g., `Demo_UI_v1`, `Demo_Review_Report.md`).

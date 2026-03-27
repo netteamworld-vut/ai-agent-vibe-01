@@ -38,11 +38,12 @@ Spawn the **development-reviewer** sub-agent.
 
 Instruct it to:
 
-1. Read `frontend_implementation_guide.md` in full.
-2. Review the implemented source code against the guide.
-3. Verify that **all** features are fully implemented according to the provided guidelines.
-4. Verify the project can build and deploy to Production.
-5. Produce a structured report with an **Overall Completion %**, listing:
+1. Ensure source code builds successfully and can be deployed to Production.
+2. Read `frontend_implementation_guide.md` in full.
+3. Review the implemented source code against the guide.
+4. Verify that **all** features are fully implemented according to the provided guidelines.
+5. Verify the project can build and deploy to Production.
+6. Produce a structured report with an **Overall Completion %**, listing:
    - Fully completed features
    - Partially completed features (with what is missing)
    - Missing features
@@ -76,3 +77,4 @@ Spawn the **development-reviewer** sub-agent to produce a **final report** summa
 - DO NOT add TODO in the code — make sure every feature is fully completed.
 - The evaluate-and-fix loop (Steps 1–3) runs a **maximum of 3 times**.
 - All changes **must be saved** to the workspace after completion.
+- Development files must be saved in `output/src/frontend/`.

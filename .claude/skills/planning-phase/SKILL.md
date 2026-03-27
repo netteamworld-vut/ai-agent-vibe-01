@@ -101,3 +101,10 @@ Once all documents pass the 90% threshold (or are escalated), generate a compreh
 - **Next Steps**: Recommended sequence for proceeding to development phases
 
 Present the final report to the user for **HITL approval** before marking the planning phase as complete.
+
+## Rules
+
+- **Maximum iterations**: If a document cannot reach 90% after **5 iterations**, escalate to the user for guidance.
+- **Build failures**: If a document fails during review, the loop must fix the document in the next creation step before continuing.
+- Each iteration should show a brief status update: current iteration number and the score from the latest review.
+- All output files must be saved in `./output/planning/` with clear naming conventions (e.g., `Design_Schema_v1`, `Backend_Guide_v1`).
